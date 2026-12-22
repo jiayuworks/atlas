@@ -1,0 +1,2639 @@
+{
+  "version": 1,
+  "title": "Atlas",
+  "badge": "Fictional atlas",
+  "description": "Explore eight fictional regions. The terrain, places, people and statistics are all invented for this demo.",
+  "currency": "LUM",
+  "calendar": "Year",
+  "year": 132,
+  "regions": [
+    {
+      "id": "r1",
+      "name": "Duskport",
+      "subtitle": "Western harbors",
+      "summary": "Two headlands shelter the harbor from westerly winds. Sailboats wait in the bay for the tide to turn.",
+      "children": [
+        {
+          "id": "r1-t1",
+          "name": "Duskport City",
+          "point": [
+            1262,
+            1394
+          ],
+          "gdp": 47.56,
+          "population": 21.46,
+          "specialty": "Shipping"
+        },
+        {
+          "id": "r1-t2",
+          "name": "Duskport Vale",
+          "point": [
+            892,
+            1608
+          ],
+          "gdp": 20.88,
+          "population": 12.76,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r1-t3",
+          "name": "Duskport Bay",
+          "point": [
+            986,
+            1412
+          ],
+          "gdp": 47.56,
+          "population": 23.78,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 58,
+      "gdp": [
+        91.64,
+        97.44,
+        99.76,
+        105.56,
+        113.725,
+        116
+      ],
+      "populationHistory": [
+        58.7,
+        58.56,
+        58.42,
+        58.28,
+        58.14,
+        58
+      ],
+      "finance": {
+        "revenue": 15.08,
+        "spending": 18.56
+      },
+      "industries": [
+        {
+          "name": "Shipping",
+          "share": 38
+        },
+        {
+          "name": "Public services",
+          "share": 27
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Frostpeak",
+      "subtitle": "Northern peaks",
+      "summary": "Snow crowns the northern ridge. Meltwater feeds streams in the forests on both slopes.",
+      "children": [
+        {
+          "id": "r2-t1",
+          "name": "Frostpeak City",
+          "point": [
+            1436,
+            1018
+          ],
+          "gdp": 45.6,
+          "population": 11.6,
+          "specialty": "Alpine tourism"
+        },
+        {
+          "id": "r2-t2",
+          "name": "Frostpeak Vale",
+          "point": [
+            1602,
+            742
+          ],
+          "gdp": 21.85,
+          "population": 8.41,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r2-t3",
+          "name": "Frostpeak Bay",
+          "point": [
+            1554,
+            1292
+          ],
+          "gdp": 27.55,
+          "population": 8.99,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 29,
+      "gdp": [
+        75.05,
+        79.8,
+        81.7,
+        86.45,
+        91.61,
+        95
+      ],
+      "populationHistory": [
+        27.15,
+        27.52,
+        27.89,
+        28.26,
+        28.63,
+        29
+      ],
+      "finance": {
+        "revenue": 13.3,
+        "spending": 15.96
+      },
+      "industries": [
+        {
+          "name": "Alpine tourism",
+          "share": 39
+        },
+        {
+          "name": "Public services",
+          "share": 26
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Starfall",
+      "subtitle": "Central highlands",
+      "summary": "Several mountain roads meet at the pass. The old waystation still keeps a log of travelers crossing the ridge.",
+      "children": [
+        {
+          "id": "r3-t1",
+          "name": "Starfall City",
+          "point": [
+            1946,
+            1106
+          ],
+          "gdp": 119.34,
+          "population": 42.32,
+          "specialty": "Freight"
+        },
+        {
+          "id": "r3-t2",
+          "name": "Starfall Vale",
+          "point": [
+            2268,
+            1210
+          ],
+          "gdp": 42.12,
+          "population": 29.44,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r3-t3",
+          "name": "Starfall Bay",
+          "point": [
+            2026,
+            1488
+          ],
+          "gdp": 72.54,
+          "population": 20.24,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 92,
+      "gdp": [
+        184.86,
+        196.56,
+        201.24,
+        212.94,
+        222.011,
+        234
+      ],
+      "populationHistory": [
+        89.8,
+        90.24,
+        90.68,
+        91.12,
+        91.56,
+        92
+      ],
+      "finance": {
+        "revenue": 35.1,
+        "spending": 41.18
+      },
+      "industries": [
+        {
+          "name": "Freight",
+          "share": 40
+        },
+        {
+          "name": "Public services",
+          "share": 25
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Mistveil",
+      "subtitle": "Misty isles",
+      "summary": "Fog often hides the channel at dawn. Islanders navigate by the sound of bells along the shore.",
+      "children": [
+        {
+          "id": "r4-t1",
+          "name": "Mistveil City",
+          "point": [
+            2648,
+            1022
+          ],
+          "gdp": 34.4,
+          "population": 9.66,
+          "specialty": "Ship repair"
+        },
+        {
+          "id": "r4-t2",
+          "name": "Mistveil Vale",
+          "point": [
+            2888,
+            800
+          ],
+          "gdp": 16.0,
+          "population": 6.3,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r4-t3",
+          "name": "Mistveil Bay",
+          "point": [
+            2768,
+            890
+          ],
+          "gdp": 29.6,
+          "population": 5.04,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 21,
+      "gdp": [
+        63.2,
+        67.2,
+        68.8,
+        72.8,
+        77.821,
+        80
+      ],
+      "populationHistory": [
+        21.7,
+        21.56,
+        21.42,
+        21.28,
+        21.14,
+        21
+      ],
+      "finance": {
+        "revenue": 12.8,
+        "spending": 14.72
+      },
+      "industries": [
+        {
+          "name": "Ship repair",
+          "share": 41
+        },
+        {
+          "name": "Public services",
+          "share": 24
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "Amberwood",
+      "subtitle": "Eastern forests",
+      "summary": "Conifers cover the foothills. In small woodland workshops, resin slowly hardens into amber.",
+      "children": [
+        {
+          "id": "r5-t1",
+          "name": "Amberwood City",
+          "point": [
+            2318,
+            1630
+          ],
+          "gdp": 117.0,
+          "population": 37.24,
+          "specialty": "Forestry"
+        },
+        {
+          "id": "r5-t2",
+          "name": "Amberwood Vale",
+          "point": [
+            2616,
+            1778
+          ],
+          "gdp": 58.5,
+          "population": 18.24,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r5-t3",
+          "name": "Amberwood Bay",
+          "point": [
+            2516,
+            1346
+          ],
+          "gdp": 58.5,
+          "population": 20.52,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 76,
+      "gdp": [
+        184.86,
+        196.56,
+        201.24,
+        212.94,
+        223.923,
+        234
+      ],
+      "populationHistory": [
+        73.1,
+        73.68,
+        74.26,
+        74.84,
+        75.42,
+        76
+      ],
+      "finance": {
+        "revenue": 39.78,
+        "spending": 44.93
+      },
+      "industries": [
+        {
+          "name": "Forestry",
+          "share": 42
+        },
+        {
+          "name": "Public services",
+          "share": 23
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "Windmere",
+      "subtitle": "Southern meadows",
+      "summary": "Seasonal winds sweep the lowlands as herders lead their flocks across the meadows toward the coast.",
+      "children": [
+        {
+          "id": "r6-t1",
+          "name": "Windmere City",
+          "point": [
+            1910,
+            2018
+          ],
+          "gdp": 112.86,
+          "population": 43.68,
+          "specialty": "Livestock"
+        },
+        {
+          "id": "r6-t2",
+          "name": "Windmere Vale",
+          "point": [
+            2124,
+            1758
+          ],
+          "gdp": 59.4,
+          "population": 26.04,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r6-t3",
+          "name": "Windmere Bay",
+          "point": [
+            1918,
+            1756
+          ],
+          "gdp": 25.74,
+          "population": 14.28,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 84,
+      "gdp": [
+        156.42,
+        166.32,
+        170.28,
+        180.18,
+        186.441,
+        198
+      ],
+      "populationHistory": [
+        80.75,
+        81.4,
+        82.05,
+        82.7,
+        83.35,
+        84
+      ],
+      "finance": {
+        "revenue": 35.64,
+        "spending": 39.6
+      },
+      "industries": [
+        {
+          "name": "Livestock",
+          "share": 43
+        },
+        {
+          "name": "Public services",
+          "share": 22
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "name": "Duneshore",
+      "subtitle": "Western sandbanks",
+      "summary": "At low tide, pale sandbars form a winding path between the islands.",
+      "children": [
+        {
+          "id": "r7-t1",
+          "name": "Duneshore City",
+          "point": [
+            1410,
+            2090
+          ],
+          "gdp": 58.5,
+          "population": 14.04,
+          "specialty": "Sea salt"
+        },
+        {
+          "id": "r7-t2",
+          "name": "Duneshore Vale",
+          "point": [
+            1194,
+            2216
+          ],
+          "gdp": 28.6,
+          "population": 9.0,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r7-t3",
+          "name": "Duneshore Bay",
+          "point": [
+            988,
+            2100
+          ],
+          "gdp": 42.9,
+          "population": 12.96,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 36,
+      "gdp": [
+        102.7,
+        109.2,
+        111.8,
+        118.3,
+        125.483,
+        130
+      ],
+      "populationHistory": [
+        36.7,
+        36.56,
+        36.42,
+        36.28,
+        36.14,
+        36
+      ],
+      "finance": {
+        "revenue": 24.7,
+        "spending": 27.04
+      },
+      "industries": [
+        {
+          "name": "Sea salt",
+          "share": 44
+        },
+        {
+          "name": "Public services",
+          "share": 21
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "name": "Azuray",
+      "subtitle": "Outer reefs",
+      "summary": "The reefs shelter a shallow lagoon. At night, ships follow the lighthouse beam into port.",
+      "children": [
+        {
+          "id": "r8-t1",
+          "name": "Azuray City",
+          "point": [
+            2826,
+            1846
+          ],
+          "gdp": 27.04,
+          "population": 7.56,
+          "specialty": "Aquaculture"
+        },
+        {
+          "id": "r8-t2",
+          "name": "Azuray Vale",
+          "point": [
+            3130,
+            1910
+          ],
+          "gdp": 14.04,
+          "population": 5.76,
+          "specialty": "Public services"
+        },
+        {
+          "id": "r8-t3",
+          "name": "Azuray Bay",
+          "point": [
+            2992,
+            2002
+          ],
+          "gdp": 10.92,
+          "population": 4.68,
+          "specialty": "Retail"
+        }
+      ],
+      "population": 18,
+      "gdp": [
+        41.08,
+        43.68,
+        44.72,
+        47.32,
+        49.383,
+        52
+      ],
+      "populationHistory": [
+        14.05,
+        14.84,
+        15.63,
+        16.42,
+        17.21,
+        18
+      ],
+      "finance": {
+        "revenue": 10.4,
+        "spending": 11.23
+      },
+      "industries": [
+        {
+          "name": "Aquaculture",
+          "share": 45
+        },
+        {
+          "name": "Public services",
+          "share": 20
+        },
+        {
+          "name": "Retail",
+          "share": 21
+        },
+        {
+          "name": "Other",
+          "share": 14
+        }
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "id": "r1-survey",
+      "regionId": "r1",
+      "name": "Duskport Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r1-life",
+      "regionId": "r1",
+      "name": "Duskport Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r2-survey",
+      "regionId": "r2",
+      "name": "Frostpeak Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r2-life",
+      "regionId": "r2",
+      "name": "Frostpeak Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r3-survey",
+      "regionId": "r3",
+      "name": "Starfall Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r3-life",
+      "regionId": "r3",
+      "name": "Starfall Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r4-survey",
+      "regionId": "r4",
+      "name": "Mistveil Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r4-life",
+      "regionId": "r4",
+      "name": "Mistveil Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r5-survey",
+      "regionId": "r5",
+      "name": "Amberwood Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r5-life",
+      "regionId": "r5",
+      "name": "Amberwood Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r6-survey",
+      "regionId": "r6",
+      "name": "Windmere Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r6-life",
+      "regionId": "r6",
+      "name": "Windmere Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r7-survey",
+      "regionId": "r7",
+      "name": "Duneshore Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r7-life",
+      "regionId": "r7",
+      "name": "Duneshore Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r8-survey",
+      "regionId": "r8",
+      "name": "Azuray Survey Office",
+      "mission": "Topographic mapping and navigation"
+    },
+    {
+      "id": "r8-life",
+      "regionId": "r8",
+      "name": "Azuray Museum",
+      "mission": "Field ecology and specimen collections"
+    },
+    {
+      "id": "r1-plan",
+      "name": "Duskport Planning Office",
+      "regionId": "r1",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r1-study",
+      "name": "Duskport Institute",
+      "regionId": "r1",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r2-plan",
+      "name": "Frostpeak Planning Office",
+      "regionId": "r2",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r2-study",
+      "name": "Frostpeak Institute",
+      "regionId": "r2",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r3-plan",
+      "name": "Starfall Planning Office",
+      "regionId": "r3",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r3-study",
+      "name": "Starfall Institute",
+      "regionId": "r3",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r4-plan",
+      "name": "Mistveil Planning Office",
+      "regionId": "r4",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r4-study",
+      "name": "Mistveil Institute",
+      "regionId": "r4",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r5-plan",
+      "name": "Amberwood Planning Office",
+      "regionId": "r5",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r5-study",
+      "name": "Amberwood Institute",
+      "regionId": "r5",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r6-plan",
+      "name": "Windmere Planning Office",
+      "regionId": "r6",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r6-study",
+      "name": "Windmere Institute",
+      "regionId": "r6",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r7-plan",
+      "name": "Duneshore Planning Office",
+      "regionId": "r7",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r7-study",
+      "name": "Duneshore Institute",
+      "regionId": "r7",
+      "mission": "Economic research and statistics"
+    },
+    {
+      "id": "r8-plan",
+      "name": "Azuray Planning Office",
+      "regionId": "r8",
+      "mission": "Urban planning and transport"
+    },
+    {
+      "id": "r8-study",
+      "name": "Azuray Institute",
+      "regionId": "r8",
+      "mission": "Economic research and statistics"
+    }
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "name": "Eve",
+      "organizationId": "r1-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Duneshore and Mistveil, Eve now maps changes in elevation and checks trail markers in Duskport.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant surveyor",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Surveyor",
+          "organization": "Duskport Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p2",
+      "name": "Noin",
+      "organizationId": "r1-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Windmere and Amberwood, Noin now tracks bird migration and charts plant habitats in Duskport.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant naturalist",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Naturalist",
+          "organization": "Duskport Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p3",
+      "name": "Lottie",
+      "organizationId": "r2-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Azuray and Amberwood, Lottie now maps changes in elevation and checks trail markers in Frostpeak.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant surveyor",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Surveyor",
+          "organization": "Frostpeak Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p4",
+      "name": "Rowan",
+      "organizationId": "r2-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Duneshore and Windmere, Rowan now tracks bird migration and charts plant habitats in Frostpeak.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant naturalist",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Naturalist",
+          "organization": "Frostpeak Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p5",
+      "name": "Milo",
+      "organizationId": "r3-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Duskport and Windmere, Milo now maps changes in elevation and checks trail markers in Starfall.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant surveyor",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Surveyor",
+          "organization": "Starfall Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p6",
+      "name": "Selene",
+      "organizationId": "r3-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Azuray and Duneshore, Selene now tracks bird migration and charts plant habitats in Starfall.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant naturalist",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Naturalist",
+          "organization": "Starfall Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p7",
+      "name": "Mia",
+      "organizationId": "r4-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Frostpeak and Duneshore, Mia now maps changes in elevation and checks trail markers in Mistveil.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant surveyor",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Surveyor",
+          "organization": "Mistveil Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p8",
+      "name": "Astra",
+      "organizationId": "r4-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Duskport and Azuray, Astra now tracks bird migration and charts plant habitats in Mistveil.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant naturalist",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Naturalist",
+          "organization": "Mistveil Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p9",
+      "name": "Tula",
+      "organizationId": "r5-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Starfall and Azuray, Tula now maps changes in elevation and checks trail markers in Amberwood.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant surveyor",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Surveyor",
+          "organization": "Amberwood Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p10",
+      "name": "Heron",
+      "organizationId": "r5-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Frostpeak and Duskport, Heron now tracks bird migration and charts plant habitats in Amberwood.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant naturalist",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Naturalist",
+          "organization": "Amberwood Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p11",
+      "name": "Rika",
+      "organizationId": "r6-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Mistveil and Duskport, Rika now maps changes in elevation and checks trail markers in Windmere.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant surveyor",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Surveyor",
+          "organization": "Windmere Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p12",
+      "name": "Lorne",
+      "organizationId": "r6-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Starfall and Frostpeak, Lorne now tracks bird migration and charts plant habitats in Windmere.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant naturalist",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Naturalist",
+          "organization": "Windmere Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p13",
+      "name": "Sylvie",
+      "organizationId": "r7-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Amberwood and Frostpeak, Sylvie now maps changes in elevation and checks trail markers in Duneshore.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant surveyor",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Surveyor",
+          "organization": "Duneshore Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p14",
+      "name": "Meta",
+      "organizationId": "r7-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Mistveil and Starfall, Meta now tracks bird migration and charts plant habitats in Duneshore.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant naturalist",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Naturalist",
+          "organization": "Duneshore Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p15",
+      "name": "Amber",
+      "organizationId": "r8-survey",
+      "role": "Surveyor",
+      "bio": "After fieldwork in Windmere and Starfall, Amber now maps changes in elevation and checks trail markers in Azuray.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant surveyor",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Surveyor",
+          "organization": "Azuray Survey Office"
+        }
+      ],
+      "specialty": "Elevation mapping"
+    },
+    {
+      "id": "p16",
+      "name": "Flo",
+      "organizationId": "r8-life",
+      "role": "Naturalist",
+      "bio": "After fieldwork in Amberwood and Mistveil, Flo now tracks bird migration and charts plant habitats in Azuray.",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant naturalist",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Naturalist",
+          "organization": "Azuray Museum"
+        }
+      ],
+      "specialty": "Migration and habitats"
+    },
+    {
+      "id": "p17",
+      "name": "Tide",
+      "organizationId": "r1-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Amberwood and Windmere, Tide now plans public spaces for growing towns in Duskport.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant planner",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Planner",
+          "organization": "Duskport Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "Briar",
+      "organizationId": "r1-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Mistveil and Duneshore, Briar now studies local industries and population trends in Duskport.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant researcher",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Researcher",
+          "organization": "Duskport Institute"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Finn",
+      "organizationId": "r1-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Starfall and Mistveil, Finn now monitors rock formations and hillside erosion in Duskport.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant geologist",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Geologist",
+          "organization": "Duskport Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Wynn",
+      "organizationId": "r1-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Duneshore and Amberwood, Wynn now maintains specimen collections and field journals in Duskport.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant archivist",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Archivist",
+          "organization": "Duskport Museum"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Silver",
+      "organizationId": "r1-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Duneshore and Windmere, Silver now designs transit routes between towns in Duskport.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant transit planner",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Transit planner",
+          "organization": "Duskport Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Hazel",
+      "organizationId": "r1-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Amberwood and Duneshore, Hazel now compiles annual population and industry reports in Duskport.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant statistician",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r1",
+          "label": "Statistician",
+          "organization": "Duskport Institute"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Dawn",
+      "organizationId": "r2-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Windmere and Duneshore, Dawn now plans public spaces for growing towns in Frostpeak.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant planner",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Planner",
+          "organization": "Frostpeak Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Isla",
+      "organizationId": "r2-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Amberwood and Azuray, Isla now studies local industries and population trends in Frostpeak.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant researcher",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Researcher",
+          "organization": "Frostpeak Institute"
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Clair",
+      "organizationId": "r2-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Mistveil and Amberwood, Clair now monitors rock formations and hillside erosion in Frostpeak.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant geologist",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Geologist",
+          "organization": "Frostpeak Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "Reed",
+      "organizationId": "r2-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Azuray and Windmere, Reed now maintains specimen collections and field journals in Frostpeak.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant archivist",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Archivist",
+          "organization": "Frostpeak Museum"
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Luna",
+      "organizationId": "r2-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Azuray and Duneshore, Luna now designs transit routes between towns in Frostpeak.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant transit planner",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Transit planner",
+          "organization": "Frostpeak Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Wren",
+      "organizationId": "r2-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Windmere and Azuray, Wren now compiles annual population and industry reports in Frostpeak.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant statistician",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r2",
+          "label": "Statistician",
+          "organization": "Frostpeak Institute"
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Elio",
+      "organizationId": "r3-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Duneshore and Azuray, Elio now plans public spaces for growing towns in Starfall.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant planner",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Planner",
+          "organization": "Starfall Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Gale",
+      "organizationId": "r3-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Windmere and Duskport, Gale now studies local industries and population trends in Starfall.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant researcher",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Researcher",
+          "organization": "Starfall Institute"
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Fern",
+      "organizationId": "r3-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Amberwood and Windmere, Fern now monitors rock formations and hillside erosion in Starfall.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant geologist",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Geologist",
+          "organization": "Starfall Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Elara",
+      "organizationId": "r3-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Duskport and Duneshore, Elara now maintains specimen collections and field journals in Starfall.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant archivist",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Archivist",
+          "organization": "Starfall Museum"
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Onyx",
+      "organizationId": "r3-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Duskport and Azuray, Onyx now designs transit routes between towns in Starfall.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant transit planner",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Transit planner",
+          "organization": "Starfall Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "June",
+      "organizationId": "r3-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Duneshore and Duskport, June now compiles annual population and industry reports in Starfall.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant statistician",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r3",
+          "label": "Statistician",
+          "organization": "Starfall Institute"
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Arlo",
+      "organizationId": "r4-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Azuray and Duskport, Arlo now plans public spaces for growing towns in Mistveil.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant planner",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Planner",
+          "organization": "Mistveil Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Alba",
+      "organizationId": "r4-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Duneshore and Frostpeak, Alba now studies local industries and population trends in Mistveil.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant researcher",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Researcher",
+          "organization": "Mistveil Institute"
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "Clay",
+      "organizationId": "r4-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Windmere and Duneshore, Clay now monitors rock formations and hillside erosion in Mistveil.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r7",
+          "label": "Assistant geologist",
+          "organization": "Duneshore Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Geologist",
+          "organization": "Mistveil Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "Skye",
+      "organizationId": "r4-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Frostpeak and Azuray, Skye now maintains specimen collections and field journals in Mistveil.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant archivist",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Archivist",
+          "organization": "Mistveil Museum"
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "Sage",
+      "organizationId": "r4-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Frostpeak and Duskport, Sage now designs transit routes between towns in Mistveil.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant transit planner",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Transit planner",
+          "organization": "Mistveil Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "River",
+      "organizationId": "r4-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Azuray and Frostpeak, River now compiles annual population and industry reports in Mistveil.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant statistician",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r4",
+          "label": "Statistician",
+          "organization": "Mistveil Institute"
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Holly",
+      "organizationId": "r5-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Duskport and Frostpeak, Holly now plans public spaces for growing towns in Amberwood.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant planner",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Planner",
+          "organization": "Amberwood Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Kai",
+      "organizationId": "r5-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Azuray and Starfall, Kai now studies local industries and population trends in Amberwood.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant researcher",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Researcher",
+          "organization": "Amberwood Institute"
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "Ash",
+      "organizationId": "r5-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Duneshore and Azuray, Ash now monitors rock formations and hillside erosion in Amberwood.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r7",
+          "label": "Field intern",
+          "organization": "Duneshore Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r8",
+          "label": "Assistant geologist",
+          "organization": "Azuray Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Geologist",
+          "organization": "Amberwood Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "Cedar",
+      "organizationId": "r5-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Starfall and Duskport, Cedar now maintains specimen collections and field journals in Amberwood.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant archivist",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Archivist",
+          "organization": "Amberwood Museum"
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "Rain",
+      "organizationId": "r5-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Starfall and Frostpeak, Rain now designs transit routes between towns in Amberwood.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant transit planner",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Transit planner",
+          "organization": "Amberwood Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "May",
+      "organizationId": "r5-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Duskport and Starfall, May now compiles annual population and industry reports in Amberwood.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant statistician",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r5",
+          "label": "Statistician",
+          "organization": "Amberwood Institute"
+        }
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "Jules",
+      "organizationId": "r6-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Frostpeak and Starfall, Jules now plans public spaces for growing towns in Windmere.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant planner",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Planner",
+          "organization": "Windmere Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p48",
+      "name": "Piper",
+      "organizationId": "r6-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Duskport and Mistveil, Piper now studies local industries and population trends in Windmere.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant researcher",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Researcher",
+          "organization": "Windmere Institute"
+        }
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "Flint",
+      "organizationId": "r6-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Azuray and Duskport, Flint now monitors rock formations and hillside erosion in Windmere.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r8",
+          "label": "Field intern",
+          "organization": "Azuray Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r1",
+          "label": "Assistant geologist",
+          "organization": "Duskport Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Geologist",
+          "organization": "Windmere Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "Nova",
+      "organizationId": "r6-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Mistveil and Frostpeak, Nova now maintains specimen collections and field journals in Windmere.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant archivist",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Archivist",
+          "organization": "Windmere Museum"
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "Zeph",
+      "organizationId": "r6-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Mistveil and Starfall, Zeph now designs transit routes between towns in Windmere.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant transit planner",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Transit planner",
+          "organization": "Windmere Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Glen",
+      "organizationId": "r6-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Frostpeak and Mistveil, Glen now compiles annual population and industry reports in Windmere.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant statistician",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r6",
+          "label": "Statistician",
+          "organization": "Windmere Institute"
+        }
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "Rue",
+      "organizationId": "r7-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Starfall and Mistveil, Rue now plans public spaces for growing towns in Duneshore.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant planner",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Planner",
+          "organization": "Duneshore Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Lyra",
+      "organizationId": "r7-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Frostpeak and Amberwood, Lyra now studies local industries and population trends in Duneshore.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant researcher",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Researcher",
+          "organization": "Duneshore Institute"
+        }
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "Marin",
+      "organizationId": "r7-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Duskport and Frostpeak, Marin now monitors rock formations and hillside erosion in Duneshore.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r1",
+          "label": "Field intern",
+          "organization": "Duskport Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r2",
+          "label": "Assistant geologist",
+          "organization": "Frostpeak Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Geologist",
+          "organization": "Duneshore Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p56",
+      "name": "Cliff",
+      "organizationId": "r7-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Amberwood and Starfall, Cliff now maintains specimen collections and field journals in Duneshore.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant archivist",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Archivist",
+          "organization": "Duneshore Museum"
+        }
+      ]
+    },
+    {
+      "id": "p57",
+      "name": "Iris",
+      "organizationId": "r7-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Amberwood and Mistveil, Iris now designs transit routes between towns in Duneshore.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r5",
+          "label": "Field intern",
+          "organization": "Amberwood Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant transit planner",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Transit planner",
+          "organization": "Duneshore Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p58",
+      "name": "Brooke",
+      "organizationId": "r7-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Starfall and Amberwood, Brooke now compiles annual population and industry reports in Duneshore.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant statistician",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r7",
+          "label": "Statistician",
+          "organization": "Duneshore Institute"
+        }
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Linden",
+      "organizationId": "r8-plan",
+      "role": "Planner",
+      "bio": "After fieldwork in Mistveil and Amberwood, Linden now plans public spaces for growing towns in Azuray.",
+      "specialty": "Urban design",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant planner",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Planner",
+          "organization": "Azuray Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Neve",
+      "organizationId": "r8-study",
+      "role": "Researcher",
+      "bio": "After fieldwork in Starfall and Windmere, Neve now studies local industries and population trends in Azuray.",
+      "specialty": "Regional economics",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r3",
+          "label": "Field intern",
+          "organization": "Starfall Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant researcher",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Researcher",
+          "organization": "Azuray Institute"
+        }
+      ]
+    },
+    {
+      "id": "p61",
+      "name": "Coral",
+      "organizationId": "r8-survey",
+      "role": "Geologist",
+      "bio": "After fieldwork in Frostpeak and Starfall, Coral now monitors rock formations and hillside erosion in Azuray.",
+      "specialty": "Slope erosion",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r2",
+          "label": "Field intern",
+          "organization": "Frostpeak Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r3",
+          "label": "Assistant geologist",
+          "organization": "Starfall Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Geologist",
+          "organization": "Azuray Survey Office"
+        }
+      ]
+    },
+    {
+      "id": "p62",
+      "name": "Soren",
+      "organizationId": "r8-life",
+      "role": "Archivist",
+      "bio": "After fieldwork in Windmere and Mistveil, Soren now maintains specimen collections and field journals in Azuray.",
+      "specialty": "Field collections",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r4",
+          "label": "Assistant archivist",
+          "organization": "Mistveil Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Archivist",
+          "organization": "Azuray Museum"
+        }
+      ]
+    },
+    {
+      "id": "p63",
+      "name": "Moss",
+      "organizationId": "r8-plan",
+      "role": "Transit planner",
+      "bio": "After fieldwork in Windmere and Amberwood, Moss now designs transit routes between towns in Azuray.",
+      "specialty": "Transport networks",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r6",
+          "label": "Field intern",
+          "organization": "Windmere Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r5",
+          "label": "Assistant transit planner",
+          "organization": "Amberwood Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Transit planner",
+          "organization": "Azuray Planning Office"
+        }
+      ]
+    },
+    {
+      "id": "p64",
+      "name": "Viola",
+      "organizationId": "r8-study",
+      "role": "Statistician",
+      "bio": "After fieldwork in Mistveil and Windmere, Viola now compiles annual population and industry reports in Azuray.",
+      "specialty": "Annual surveys",
+      "history": [
+        {
+          "year": 125,
+          "regionId": "r4",
+          "label": "Field intern",
+          "organization": "Mistveil Field Station"
+        },
+        {
+          "year": 128,
+          "regionId": "r6",
+          "label": "Assistant statistician",
+          "organization": "Windmere Field Team"
+        },
+        {
+          "year": 131,
+          "regionId": "r8",
+          "label": "Statistician",
+          "organization": "Azuray Institute"
+        }
+      ]
+    }
+  ]
+}

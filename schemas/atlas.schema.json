@@ -1,0 +1,379 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Atlas data pack",
+  "definitions": {
+    "identifier": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    "point": {
+      "type": "array",
+      "items": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4000
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3000
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "district": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "point"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "point": {
+          "$ref": "#/definitions/point"
+        },
+        "specialty": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "gdp": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "population": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "region": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "summary",
+        "subtitle",
+        "children",
+        "population",
+        "gdp"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "subtitle": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/district"
+          },
+          "minItems": 0
+        },
+        "point": {
+          "$ref": "#/definitions/point"
+        },
+        "population": {
+          "description": "Population in tens of thousands",
+          "anyOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gdp": {
+          "description": "Annual GDP in hundreds of millions, earliest first",
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "populationHistory": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 2
+        },
+        "industries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "share"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "share": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "finance": {
+          "type": "object",
+          "required": [
+            "revenue",
+            "spending"
+          ],
+          "properties": {
+            "revenue": {
+              "type": "number",
+              "minimum": 0
+            },
+            "spending": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "organization": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "regionId"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "regionId": {
+          "$ref": "#/definitions/identifier"
+        },
+        "mission": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "year",
+        "regionId",
+        "label"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "regionId": {
+          "$ref": "#/definitions/identifier"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "organization": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "person": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "organizationId",
+        "role",
+        "bio",
+        "history"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "organizationId": {
+          "$ref": "#/definitions/identifier"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "bio": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/entry"
+          },
+          "minItems": 0
+        },
+        "specialty": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "description",
+    "badge",
+    "calendar",
+    "currency",
+    "year",
+    "regions",
+    "organizations",
+    "people"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "badge": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "calendar": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "currency": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/region"
+      },
+      "minItems": 1
+    },
+    "organizations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/organization"
+      },
+      "minItems": 0
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/person"
+      },
+      "minItems": 0
+    },
+    "outlines": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "$ref": "#/definitions/point"
+        },
+        "minItems": 2
+      },
+      "minItems": 0
+    },
+    "accent": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "appearance": {
+      "enum": [
+        "system",
+        "light",
+        "dark"
+      ]
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,409 @@
+#panel.detail {
+  --c0: #1679da;
+  --c1: #22a69c;
+  --c2: #e1a049;
+  --c3: #9485d6;
+  width: clamp(350px, 38vw, 420px);
+  padding: 0;
+  background: linear-gradient(145deg, #fffffffa, #f6fafeed);
+  font-variant-numeric: tabular-nums;
+}
+.detail header {
+  position: sticky;
+  top: 0;
+  padding: 21px 23px 12px;
+  z-index: 1;
+  background: #fbfdfff7;
+  backdrop-filter: blur(22px);
+  border-bottom: 1px solid #213b5112;
+}
+.detail article {
+  padding: 4px 23px 22px;
+}
+.detail .split {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+#panel.detail .go {
+  margin: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #1c466510;
+  color: #46607a;
+  padding: 0;
+  line-height: 1;
+  font-size: 22px;
+  font-weight: 400;
+}
+#panel.detail .go.back {
+  width: auto;
+  height: auto;
+  border-radius: 9px;
+  padding: 5px 10px;
+  color: #1269bb;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.detail nav {
+  display: flex;
+  margin: 0 -12px;
+  gap: 2px;
+}
+.detail nav button {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: #596d7f;
+  padding: 8px 5px;
+  border-radius: 13px;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.15;
+  letter-spacing: -0.12px;
+}
+.detail nav button:hover {
+  background: #eaf0f6;
+}
+.detail nav button[aria-pressed="true"] {
+  color: #0067cd;
+  background: #e2efff;
+}
+.detail nav button:focus-visible,
+.detail .sort button:focus-visible {
+  outline: 2px solid #007aff;
+  outline-offset: -2px;
+}
+.detail .sort {
+  display: flex;
+  gap: 3px;
+  background: #46647c10;
+  border-radius: 13px;
+  padding: 4px;
+}
+.detail .sort button {
+  flex: 1 0 auto;
+  font-size: 13px;
+  color: #526577;
+  padding: 9px 6px;
+  border-radius: 10px;
+}
+.detail .sort button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 1px 4px #19345223;
+  color: #132f46;
+  font-weight: 600;
+}
+.detail .block {
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 1px solid #132c4515;
+}
+.detail .block:first-child {
+  margin-top: 0;
+  border: 0;
+}
+.detail .block p {
+  font-size: 13px;
+  color: #577085;
+  margin: 0 0 12px;
+}
+.detail h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 620;
+}
+.detail .jump,
+.detail #play {
+  float: right;
+  font-size: 13px;
+  color: #0769c6;
+  padding: 2px;
+  font-weight: 500;
+}
+.detail .area {
+  margin: 4px 0 13px;
+  font-size: 13px;
+}
+#panel.detail .people {
+  border: 0;
+  padding: 0;
+}
+.detail .story {
+  line-height: 1.75;
+  margin: 12px 0;
+}
+.detail .towns {
+  margin: 0;
+}
+.detail .pairs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 12px 0 4px;
+  gap: 12px;
+  font-size: 12px;
+  color: #506577;
+}
+.detail .pairs strong {
+  color: #142638;
+  font-size: 23px;
+  font-weight: 620;
+  letter-spacing: -0.5px;
+}
+.detail .history {
+  background: #d6e9ed42;
+  padding: 15px;
+  margin: 16px 0;
+  border-radius: 18px;
+}
+.detail .history svg {
+  width: 100%;
+  display: block;
+  margin: 8px 0;
+}
+.detail .yearlist {
+  display: flex;
+  justify-content: space-between;
+  overflow: auto;
+  gap: 6px;
+  font-size: 12px;
+}
+.detail .yearlist span {
+  text-align: center;
+  flex: none;
+}
+.detail .stack {
+  display: flex;
+  border-radius: 8px;
+  height: 15px;
+  overflow: hidden;
+  gap: 2px;
+  margin: 12px 0;
+}
+.detail .legend {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  font-size: 13px;
+}
+.detail .legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.detail .legend b {
+  float: right;
+}
+.detail .sort {
+  margin: 12px 0;
+}
+.detail .townRow {
+  width: 100%;
+  text-align: left;
+  padding: 13px 12px;
+  border-radius: 14px;
+}
+.detail .townRow:hover {
+  background: #edf3f9;
+}
+.detail .townRow .split {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+.detail .bar,
+.detail .bar i {
+  height: 6px;
+  display: block;
+  border-radius: 8px;
+  background: #66849f19;
+}
+.detail .bar {
+  margin-top: 11px;
+}
+.detail .bar i {
+  background: linear-gradient(90deg, #4894d1, #38aca6);
+}
+.detail .personHead {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 14px;
+  color: #516679;
+}
+.detail .personHead .avatar {
+  width: 60px;
+  height: 60px;
+  flex: none;
+  font-size: 25px;
+}
+.detail .personHead h2 {
+  color: #182f43;
+  margin-bottom: 4px;
+}
+.detail .step {
+  padding: 13px 16px 13px 32px;
+  position: relative;
+}
+.detail .step:before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 18px;
+  box-shadow: 0 0 0 4px #5487ac15;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+}
+.detail .step span {
+  display: block;
+  font-size: 13px;
+  margin-top: 4px;
+  color: #546a7d;
+}
+.detail article > .split {
+  margin: 18px 0 6px;
+}
+.detail article > .split h3 {
+  margin: 0;
+}
+@media (max-width: 850px) {
+  #panel.detail {
+    width: min(480px, calc(100% - 24px));
+    max-height: 43dvh;
+  }
+  .detail header {
+    padding: 12px 15px 8px;
+  }
+  .detail article {
+    padding: 0 15px 15px;
+  }
+  .detail .area {
+    margin: 1px 0 7px;
+  }
+  .detail nav {
+    margin-inline: -7px;
+  }
+  .detail .personHead .avatar {
+    height: 43px;
+    width: 43px;
+    font-size: 20px;
+  }
+}
+.detail header .resume {
+  float: none;
+  display: block;
+  margin: 0 0 7px;
+}
+#panel .people button {
+  min-width: 0;
+}
+#panel .avatar {
+  flex-shrink: 0;
+}
+#panel .people small {
+  overflow-wrap: normal;
+}
+.detail .towns button {
+  flex: 1 1 90px;
+  font-size: 13px;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.detail .step small {
+  font-variant-numeric: tabular-nums;
+}
+
+.detail header .go {
+  flex-shrink: 0;
+}
+.detail .townRow .split > span {
+  flex-shrink: 0;
+}
+.detail .yearlist span {
+  white-space: nowrap;
+}
+.detail .legend div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.detail .legend i {
+  flex-shrink: 0;
+}
+.detail .legend b {
+  margin-left: auto;
+}
+@container (max-width:375px) {
+  .detail header {
+    padding-inline: 16px;
+  }
+  .detail article {
+    padding-inline: 16px;
+  }
+  .detail nav {
+    margin-inline: -9px;
+  }
+  .detail nav button {
+    font-size: 11.5px;
+    padding-inline: 3px;
+  }
+  .detail .legend {
+    grid-template-columns: 1fr;
+  }
+  .detail .history {
+    padding: 12px;
+  }
+  .detail .towns button {
+    min-height: 38px;
+    padding-inline: 3px;
+  }
+  .detail .sort button {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+}
+@container (max-width:324px) {
+  .detail nav button {
+    flex-direction: row;
+    min-height: 42px;
+  }
+  .detail nav button[aria-pressed="false"] span {
+    display: none;
+  }
+  .detail nav button[aria-pressed="true"] {
+    padding-inline: 8px;
+  }
+  .detail .sort button {
+    font-size: 12px;
+    padding-inline: 3px;
+  }
+  .detail .townRow {
+    padding-inline: 6px;
+  }
+  .detail .towns button {
+    flex-basis: 74px;
+  }
+  .detail .history {
+    padding-inline: 8px;
+  }
+  .detail .yearlist {
+    gap: 3px;
+    font-size: 11px;
+  }
+}
+@media (max-height: 540px) {
+  #panel.detail {
+    max-height: calc(100dvh - 155px);
+  }
+  .detail header {
+    position: static;
+  }
+}

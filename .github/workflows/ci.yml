@@ -37,3 +37,31 @@ jobs:
             dist/
             offline/index.html
           if-no-files-found: error
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && startsWith(github.event.head_commit.message, 'Release v')
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: atlas
+          path: build
+      - name: Publish verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="v$(node -p 'require("./package.json").version')"
+          test "$(git log -1 --format=%s)" = "Release $version"
+          cp build/offline/index.html Atlas.html
+          mkdir atlas
+          cp Atlas.html atlas/
+          git archive --prefix=atlas/ -o "Atlas-$version.zip" HEAD
+          zip -q "Atlas-$version.zip" atlas/Atlas.html
+          sha256sum Atlas.html "Atlas-$version.zip" > SHA256SUMS
+          gh release create "$version" --target "$GITHUB_SHA" --title "Atlas $version" \
+            --notes-file RELEASE.md Atlas.html "Atlas-$version.zip" SHA256SUMS

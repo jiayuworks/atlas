@@ -1,0 +1,290 @@
+:root {
+  --brand: #0968d0;
+  --accent: var(--brand);
+  --wash: color-mix(in srgb, var(--accent) 11%, transparent);
+}
+#home img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 11px;
+}
+#home span {
+  max-width: min(33vw, 290px);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#theme {
+  display: flex;
+  padding: 4px;
+  gap: 3px;
+  background: #8196a71c;
+  border-radius: 13px;
+  margin: 13px 0 2px;
+}
+#theme button {
+  flex: 1;
+  padding: 7px 4px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 540;
+}
+#theme [aria-pressed="true"] {
+  background: #fff;
+  box-shadow: 0 1px 5px #1425321a;
+}
+#layers button.on:after {
+  border-color: var(--brand);
+}
+#panel.detail .jump,
+#panel.detail #play,
+#options .current:after {
+  color: var(--accent);
+}
+#panel .go,
+#panel.detail button.active,
+#panel.detail .go.back,
+#panel.detail nav button[aria-pressed="true"],
+#options div[aria-selected="true"],
+#views button.on,
+#gear[aria-expanded="true"] {
+  color: var(--accent);
+  background: var(--wash);
+}
+#panel.detail {
+  --c0: var(--brand);
+}
+#panel .people .avatar {
+  overflow: hidden;
+}
+#panel .avatar svg {
+  width: 100%;
+  height: 100%;
+}
+#panel .townRow .bar i {
+  transition: width 0.3s;
+}
+#panel .history output {
+  display: block;
+  font-size: 12px;
+  font-weight: 550;
+  color: #116e69;
+  min-height: 16px;
+  margin-top: 10px;
+}
+#panel .history button {
+  color: inherit;
+  font-size: inherit;
+  padding: 4px 2px;
+  border-radius: 7px;
+  flex: none;
+}
+#panel .yearlist button[aria-pressed="true"] {
+  background: #199b891a;
+  color: #0b6c60;
+}
+#panel .history svg {
+  touch-action: pan-y;
+  cursor: crosshair;
+}
+#panel .history svg circle[data-active="true"] {
+  fill: #168d85;
+  stroke: white;
+  r: 5;
+}
+#panel button,
+#prefs button {
+  transition:
+    background-color 0.17s,
+    color 0.17s;
+}
+#panel .townRow:active,
+#panel .people button:active {
+  transform: scale(0.98);
+}
+#panel .empty {
+  font-size: 14px;
+  color: #5a6b79;
+  line-height: 1.55;
+}
+#status[role="alert"] {
+  background: white;
+  color: #1a3140;
+  padding: 20px;
+  border-radius: 16px;
+  max-width: min(400px, 88vw);
+  white-space: normal;
+  z-index: 10;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --accent: color-mix(in srgb, var(--brand) 45%, white);
+  --wash: color-mix(in srgb, var(--accent) 17%, transparent);
+  --ink: #f1f6fd;
+  --hint: #aebfce;
+  --line: #daeaff22;
+  --surface: #142435ef;
+}
+[data-theme="dark"] body {
+  background: #111e2b;
+  color: var(--ink);
+}
+[data-theme="dark"]
+  :is(
+    .glass,
+    #home,
+    #gear,
+    #finder,
+    #prefs,
+    #panel,
+    #panel.detail,
+    #zoom .glass,
+    #about,
+    #results,
+    #focusLabel
+  ) {
+  background: linear-gradient(135deg, #21374bf5, var(--surface));
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow:
+    0 12px 38px #03071044,
+    inset 0 1px 0 #ffffff0d;
+}
+[data-theme="dark"] #panel header {
+  background: #1e3245f7;
+  border-color: var(--line);
+}
+[data-theme="dark"]
+  :is(
+    #options div,
+    #search,
+    .pairs strong,
+    .personHead h2,
+    #panel .pairs strong,
+    #panel .personHead h2,
+    #status
+  ) {
+  color: var(--ink);
+}
+[data-theme="dark"]
+  :is(
+    #panel small,
+    #panel .area,
+    #panel .personHead,
+    #panel .pairs,
+    #panel .block p,
+    #panel .caption,
+    #panel .notice,
+    #panel .step span,
+    #prefs #tip,
+    #caption,
+    kbd,
+    #search::placeholder,
+    #panel .empty
+  ) {
+  color: var(--hint);
+}
+[data-theme="dark"]
+  #panel
+  :is(.story, nav button, .sort button, .go[aria-label]) {
+  color: #d1e0ed;
+}
+[data-theme="dark"]
+  :is(
+    .step,
+    .towns button,
+    .heading span,
+    #panel .history,
+    #panel .sort,
+    #panel .bar,
+    kbd
+  ) {
+  background: #b4cde611;
+  color: inherit;
+}
+[data-theme="dark"] :is(#panel .block, #layers, .people, kbd) {
+  border-color: var(--line);
+}
+[data-theme="dark"]
+  :is(
+    button:hover,
+    #layers button:hover,
+    .people button:hover,
+    #panel .townRow:hover
+  ) {
+  background: #a1c3e21a;
+}
+[data-theme="dark"]
+  :is(#theme [aria-pressed="true"], #panel .sort button[aria-pressed="true"]) {
+  background: #3a536b;
+  color: var(--ink);
+}
+[data-theme="dark"]
+  #panel
+  :is(.history output, .gain, .yearlist button[aria-pressed="true"]) {
+  color: #78e6cf;
+}
+[data-theme="dark"] #panel .history svg path[stroke] {
+  stroke: #65d4c3;
+}
+[data-theme="dark"] #panel .history svg path[stroke-dasharray] {
+  stroke: #4b6277;
+}
+[data-theme="dark"] #trail text {
+  stroke: #182635;
+  fill: white;
+}
+[data-theme="dark"] #panel .step.active {
+  color: var(--accent);
+  background: var(--wash);
+}
+[data-theme="dark"] #status[role="alert"] {
+  background: #1c3246;
+}
+@media (max-width: 620px) {
+  #home img {
+    width: 32px;
+    height: 32px;
+  }
+  #home span {
+    max-width: calc(100vw - 43vw - 133px);
+  }
+  #panel .yearlist {
+    gap: 1px;
+    font-size: 11px;
+  }
+  #panel .yearlist button {
+    min-height: 40px;
+  }
+  #panel .history {
+    padding-inline: 9px;
+  }
+  #panel .detail button,
+  #panel .sort button {
+    min-height: 36px;
+  }
+  #prefs #layers button {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+[data-theme="dark"] #zoom button {
+  color: var(--ink);
+}
+[data-theme="dark"] #zoom div:before {
+  background: var(--line);
+}
+#home img {
+  flex: none;
+}
+@media (max-width: 355px) {
+  #home img {
+    display: none;
+  }
+}

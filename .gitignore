@@ -1,0 +1,10 @@
+node_modules/
+dist/
+offline/
+.DS_Store
+__pycache__/
+
+/data/*
+!/data/demo/
+/build-local/
+.venv/

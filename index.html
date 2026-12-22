@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="status">Loading terrain…</div>
+    <svg id="trail" aria-hidden="true"></svg>
+    <div id="labels"></div>
+    <button class="glass" id="home" title="Reset map">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2=".35" y2="1">
+            <stop stop-color="#1863be" />
+            <stop offset=".75" stop-color="#8ce1ea" />
+          </linearGradient>
+          <linearGradient id="front" x2=".7" y2="1">
+            <stop stop-color="#21c7ae" />
+            <stop offset="1" stop-color="#006389" />
+          </linearGradient>
+          <clipPath id="squircle">
+            <path d="M32 0C59 0 64 5 64 32S59 64 32 64 0 59 0 32 5 0 32 0Z" />
+          </clipPath>
+        </defs>
+        <g clip-path="url(#squircle)">
+          <path fill="url(#sky)" d="M0 0H64V64H0Z" />
+          <circle cx="46" cy="17" r="7" fill="#ffe29a" />
+          <path
+            fill="#eefbff"
+            d="M-2 42 12 25 16 29 29 10 43 30 50 24 66 41V66H0Z"
+          />
+          <path
+            fill="#477cc4"
+            d="m-2 44 14-14 3 4 8-8 4 2 3-9 11 14 8-4 18 14V67H0Z"
+          />
+          <path
+            fill="#124f96"
+            d="M0 56 19 40 27 35 30 19 41 33 50 29 64 41V64H0Z"
+          />
+          <path fill="#57d9b2" d="M-1 30Q14 31 37 47L65 43V65H0Z" />
+          <path fill="url(#front)" d="M-3 41Q14 40 26 46Q47 33 67 31V66H0Z" />
+          <path
+            fill="#f5ffff"
+            d="M44 37Q19 43 35 46C57 50 26 53 29 65H13C16 54 53 52 32 48Q14 44 44 37"
+          />
+        </g>
+      </svg>
+      <span>Atlas</span>
+    </button>
+    <button
+      class="glass"
+      id="gear"
+      aria-label="Map settings"
+      aria-expanded="false"
+      aria-controls="prefs"
+      title="Map settings"
+    >
+      <svg
+        width="23"
+        height="23"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M10 2h4l.65 2.5 1.95.82 2.25-1.27 2.98 3-1.25 2.26.82 1.94L23 12v2l-2.45.7-.85 1.94 1.2 2.18-2.82 2.82-2.24-1.24-1.9.78L13.4 23h-3l-.68-2.13-1.94-.81-2.2 1.17-2.87-2.87 1.25-2.21-.81-1.95L1 13.5v-3l2.39-.7.8-1.9L3 5.7l2.8-2.8 2.21 1.21 1.51-.63Z"
+          transform="translate(1 1) scale(.91)"
+        />
+        <circle cx="12" cy="12" r="3.5" />
+      </svg>
+    </button>
+    <div id="finder" class="glass">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15.5 15.5 5 5" /></svg
+      ><input
+        id="search"
+        role="combobox"
+        aria-label="Search places and people"
+        aria-expanded="false"
+        aria-controls="options"
+        aria-autocomplete="list"
+        autocomplete="off"
+        placeholder="Search"
+      /><kbd>⌘ K</kbd
+      ><button id="clear" aria-label="Clear search" hidden>×</button>
+      <div id="results" class="glass" hidden>
+        <div id="caption"></div>
+        <div id="options" role="listbox" aria-label="Places and people"></div>
+      </div>
+    </div>
+    <span id="focusLabel" hidden></span>
+    <section class="glass" id="panel" hidden></section>
+    <section id="prefs" class="glass" hidden aria-label="Map settings">
+      <header>
+        Map settings<button id="info" aria-label="About Atlas">ⓘ</button>
+      </header>
+      <div id="theme" role="group" aria-label="Appearance">
+        <button data-mode="system">System</button
+        ><button data-mode="light">Light</button
+        ><button data-mode="dark">Dark</button>
+      </div>
+      <div id="layers">
+        <button role="switch" aria-checked="true" class="on" id="terrain">
+          Terrain</button
+        ><button role="switch" aria-checked="true" class="on" id="border">
+          Borders</button
+        ><button role="switch" aria-checked="false" id="names">Labels</button>
+      </div>
+      <div id="bottom">
+        <button
+          id="dial"
+          aria-label="Compass. Use arrow keys to rotate and tilt, or click to face north."
+          title="Drag to rotate or tilt. Click to face north."
+        >
+          <svg viewBox="0 0 60 60" id="needle" aria-hidden="true">
+            <circle
+              cx="30"
+              cy="30"
+              r="26"
+              stroke="#9aa7ad"
+              stroke-width="2.8"
+              stroke-dasharray="1 4.105"
+              fill="none"
+            />
+            <text
+              x="30"
+              y="15"
+              font-size="10"
+              font-weight="750"
+              fill="#e2413c"
+              text-anchor="middle"
+            >
+              N
+            </text>
+            <path d="M30 18 37 32 30 30 23 32Z" fill="#f04641" />
+            <path d="M30 46 23 32 30 30 37 32Z" fill="#516378" />
+          </svg>
+        </button>
+        <div id="views">
+          <button id="flat" class="on">Top</button><button id="solid">3D</button
+          ><button id="low">Low</button>
+        </div>
+      </div>
+      <div id="tip">Drag to rotate or tilt · Tap for north</div>
+    </section>
+    <div id="zoom">
+      <button class="glass" id="reset" title="Reset map" aria-label="Reset map">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M4 9V6a2 2 0 0 1 2-2h3m6 0h3a2 2 0 0 1 2 2v3m0 6v3a2 2 0 0 1-2 2h-3m-6 0H6a2 2 0 0 1-2-2v-3"
+          />
+          <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+        </svg>
+      </button>
+      <div class="glass">
+        <button id="minus" title="Zoom out" aria-label="Zoom out">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14" />
+          </svg></button
+        ><button id="plus" title="Zoom in" aria-label="Zoom in">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M12 5v14" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <dialog id="about">
+      <h2>Atlas</h2>
+      <p></p>
+      <p>
+        Select a region to explore its people and economy. Choose a person to
+        follow their career on the map.
+      </p>
+      <p>
+        Drag the compass sideways to rotate or vertically to tilt. Click it to
+        face north. You can also right-drag or Shift-drag on the map.
+        Double-click to zoom in. Press Esc to go back.
+      </p>
+      <button class="go" id="dismiss">Done</button>
+    </dialog>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

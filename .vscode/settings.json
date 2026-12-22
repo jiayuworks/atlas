@@ -1,0 +1,16 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "/data/*/atlas.json"
+      ],
+      "url": "./schemas/atlas.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/data/*/geometry.json"
+      ],
+      "url": "./schemas/geometry.schema.json"
+    }
+  ]
+}
